@@ -1,0 +1,104 @@
+# 🍔 KI MASSA! - Sistema de Delivery
+
+## 👥 Integrantes
+
+* **Beatriz Gonçalves da Silva** - RGM: 42640954
+* **Enzo Moraes Sousa** - RGM: 47766786
+* **Breno Brasil da Silva** - RGM: 48365963
+* **Jean Phillipe Ferreira Lopes** - RGM: 48186066
+
+---
+
+## 🎯 Objetivo do Sistema
+
+O sistema **KI MASSA!** tem como objetivo gerenciar uma plataforma de delivery de comida, permitindo o controle completo de restaurantes, clientes, pedidos e entregadores.
+
+A aplicação será desenvolvida em **Java**, com execução em linha de comando, possibilitando que operadores realizem o cadastro, atualização e acompanhamento das principais entidades do sistema.
+
+Além disso, o sistema será responsável por controlar o ciclo completo dos pedidos, desde a criação até a entrega, aplicando regras de negócio importantes como cálculo automático de valores e gerenciamento da disponibilidade de entregadores.
+
+---
+
+## ⚙️ Funcionalidades Principais
+
+* Cadastro de restaurantes
+* Cadastro de produtos
+* Cadastro de clientes
+* Cadastro de entregadores
+* Criação e gerenciamento de pedidos
+* Cálculo automático do valor total do pedido
+* Atribuição de entregadores aos pedidos
+* Visualização de pedidos e histórico
+
+---
+
+## 🏗️ Estrutura de Classes
+
+O sistema é composto pelas seguintes classes principais:
+
+* **Restaurante** → Gerencia os dados dos restaurantes parceiros
+* **Produto** → Representa os itens disponíveis para venda
+* **Cliente** → Armazena os dados dos clientes
+* **Entregador** → Controla disponibilidade e dados dos entregadores
+* **Pedido** → Responsável pelo processamento e cálculo do pedido
+* **ItemPedido** → Representa a relação entre pedido e produtos
+
+---
+
+## 💡 Regra de Negócio Complexa
+
+O sistema implementa o cálculo automático do valor total do pedido com base nas seguintes regras:
+
+### 🧾 Cálculo do Pedido
+
+* Soma dos produtos (subtotal)
+* Aplicação de descontos progressivos:
+
+  * 5% para pedidos acima de R$ 100,00
+  * 10% para pedidos acima de R$ 200,00
+  * 15% para pedidos acima de R$ 300,00
+* Adição de taxa fixa de entrega: **R$ 8,00**
+
+### 📊 Exibição
+
+O sistema apresenta um resumo detalhado contendo:
+
+* Subtotal
+* Valor do desconto
+* Taxa de entrega
+* Valor total final
+
+### 🚚 Atribuição de Entregador
+
+* Verifica se o entregador está disponível
+* Atualiza automaticamente o status para **"em entrega"**
+
+---
+
+## 🚀 Como Executar
+
+### ▶️ Compilar o projeto
+
+```bash
+javac Main.java
+```
+
+### ▶️ Executar o sistema
+
+```bash
+java Main
+```
+
+---
+
+## 💻 Tecnologias Utilizadas
+
+* Java (Programação Orientada a Objetos)
+* PostgreSQL (Banco de Dados)
+* JDBC (para conexão com banco de dados)
+
+---
+
+## 📌 Observações
+
+Este projeto faz parte de um trabalho interdisciplinar envolvendo as disciplinas de **Programação Orientada a Objetos** e **Banco de Dados**, com foco na integração entre aplicação Java e persistência de dados.
