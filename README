@@ -1,89 +1,109 @@
 # 🍔 KI MASSA! - Sistema de Delivery
 
-## 👥 Integrantes
-
-* **Beatriz Gonçalves da Silva** - RGM: 42640954
-* **Enzo Moraes Sousa** - RGM: 47766786
-* **Breno Brasil da Silva** - RGM: 48365963
-* **Jean Phillipe Ferreira Lopes** - RGM: 48186066
+> 🚀 Sistema de gerenciamento de delivery desenvolvido em Java com foco em regras de negócio e integração com banco de dados.
 
 ---
 
-## 🎯 Objetivo do Sistema
+## 👥 Equipe
 
-O sistema **KI MASSA!** tem como objetivo gerenciar uma plataforma de delivery de comida, permitindo o controle completo de restaurantes, clientes, pedidos e entregadores.
-
-A aplicação será desenvolvida em **Java**, com execução em linha de comando, possibilitando que operadores realizem o cadastro, atualização e acompanhamento das principais entidades do sistema.
-
-Além disso, o sistema será responsável por controlar o ciclo completo dos pedidos, desde a criação até a entrega, aplicando regras de negócio importantes como cálculo automático de valores e gerenciamento da disponibilidade de entregadores.
-
----
-
-## ⚙️ Funcionalidades Principais
-
-* Cadastro de restaurantes
-* Cadastro de produtos
-* Cadastro de clientes
-* Cadastro de entregadores
-* Criação e gerenciamento de pedidos
-* Cálculo automático do valor total do pedido
-* Atribuição de entregadores aos pedidos
-* Visualização de pedidos e histórico
+* **Beatriz Gonçalves da Silva** – RGM: 42640954
+* **Enzo Moraes Sousa** – RGM: 47766786
+* **Breno Brasil da Silva** – RGM: 48365963
+* **Jean Phillipe Ferreira Lopes** – RGM: 48186066
 
 ---
 
-## 🏗️ Estrutura de Classes
+## 🎯 Visão Geral
 
-O sistema é composto pelas seguintes classes principais:
+O **KI MASSA!** é um sistema de delivery desenvolvido em **Java (CLI)** que simula o funcionamento de uma plataforma real de pedidos, permitindo o gerenciamento completo de:
 
-* **Restaurante** → Gerencia os dados dos restaurantes parceiros
-* **Produto** → Representa os itens disponíveis para venda
-* **Cliente** → Armazena os dados dos clientes
-* **Entregador** → Controla disponibilidade e dados dos entregadores
-* **Pedido** → Responsável pelo processamento e cálculo do pedido
-* **ItemPedido** → Representa a relação entre pedido e produtos
+* Restaurantes
+* Produtos
+* Clientes
+* Entregadores
+* Pedidos
+
+O sistema aplica regras de negócio reais, como cálculo automático de valores, controle de entregas e gerenciamento de disponibilidade de entregadores.
 
 ---
 
-## 💡 Regra de Negócio Complexa
+## ⚙️ Funcionalidades
 
-O sistema implementa o cálculo automático do valor total do pedido com base nas seguintes regras:
+* Cadastro de restaurantes, produtos e clientes
+* Gerenciamento de entregadores (disponibilidade)
+* Criação e acompanhamento de pedidos
+* Cálculo automático do valor total
+* Aplicação de descontos progressivos
+* Atribuição automática de entregadores
+* Histórico de pedidos
+
+---
+
+## 🏗️ Arquitetura (POO)
+
+O sistema foi estruturado utilizando conceitos de **Programação Orientada a Objetos**, com separação clara de responsabilidades:
+
+* **Restaurante** → Gerencia parceiros e cardápios
+* **Produto** → Representa itens disponíveis
+* **Cliente** → Dados e histórico de pedidos
+* **Entregador** → Controle de status e disponibilidade
+* **Pedido** → Regras de negócio e processamento
+* **ItemPedido** → Associação entre pedido e produtos
+
+---
+
+## 🧠 Regras de Negócio
 
 ### 🧾 Cálculo do Pedido
 
-* Soma dos produtos (subtotal)
-* Aplicação de descontos progressivos:
+O valor final do pedido é calculado automaticamente com base em:
 
-  * 5% para pedidos acima de R$ 100,00
-  * 10% para pedidos acima de R$ 200,00
-  * 15% para pedidos acima de R$ 300,00
-* Adição de taxa fixa de entrega: **R$ 8,00**
+* Subtotal dos produtos
+* Descontos progressivos:
 
-### 📊 Exibição
+  * 5% → pedidos acima de R$ 100
+  * 10% → pedidos acima de R$ 200
+  * 15% → pedidos acima de R$ 300
+* Taxa fixa de entrega: **R$ 8,00**
 
-O sistema apresenta um resumo detalhado contendo:
+---
+
+### 📊 Saída do Sistema
+
+O sistema exibe um resumo detalhado contendo:
 
 * Subtotal
 * Valor do desconto
 * Taxa de entrega
 * Valor total final
 
-### 🚚 Atribuição de Entregador
+---
 
-* Verifica se o entregador está disponível
-* Atualiza automaticamente o status para **"em entrega"**
+### 🚚 Entregas
+
+* Verificação automática de disponibilidade
+* Atualização de status para **“em entrega”**
+* Controle do fluxo do pedido até a finalização
 
 ---
 
-## 🚀 Como Executar
+## 🛠️ Tecnologias
 
-### ▶️ Compilar o projeto
+* ☕ **Java (POO)**
+* 🐘 **PostgreSQL**
+* 🔌 **JDBC**
+
+---
+
+## ▶️ Como Executar
+
+### 🔧 Compilar
 
 ```bash
 javac Main.java
 ```
 
-### ▶️ Executar o sistema
+### ▶️ Executar
 
 ```bash
 java Main
@@ -91,14 +111,28 @@ java Main
 
 ---
 
-## 💻 Tecnologias Utilizadas
+## 🧪 Aprendizados
 
-* Java (Programação Orientada a Objetos)
-* PostgreSQL (Banco de Dados)
-* JDBC (para conexão com banco de dados)
+Este projeto demonstra:
+
+* Aplicação prática de **POO**
+* Implementação de **regras de negócio reais**
+* Integração com **banco de dados relacional**
+* Organização de código em sistemas estruturados
 
 ---
 
-## 📌 Observações
+## 📌 Contexto Acadêmico
 
-Este projeto faz parte de um trabalho interdisciplinar envolvendo as disciplinas de **Programação Orientada a Objetos** e **Banco de Dados**, com foco na integração entre aplicação Java e persistência de dados.
+Projeto desenvolvido para as disciplinas de:
+
+* Programação Orientada a Objetos
+* Banco de Dados
+
+Com foco na integração entre lógica de aplicação e persistência de dados.
+
+---
+
+## 🏆 Destaque
+
+Projeto focado em simular um sistema real de delivery, com atenção especial às regras de negócio e organização orientada a objetos.
